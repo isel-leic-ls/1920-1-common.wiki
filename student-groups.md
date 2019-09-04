@@ -1,0 +1,5 @@
+# Student groups #
+
+Please, add a line with the following format and incrementing the group number.
+
+* G00 GitHub_username GitHub_username GitHub_username
