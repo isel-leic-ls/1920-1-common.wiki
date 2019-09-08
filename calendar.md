@@ -17,6 +17,8 @@
 * Phase 4 
   * requirements - 2 December 2019.
   * delivery - 21 December 2019.
+* Intermediate individual evaluations
+  * 4 November and 6 November.
 
 ## Weekly plan ##
 
