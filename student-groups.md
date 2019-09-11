@@ -4,3 +4,4 @@ Please, add a line with the following format and incrementing the group number.
 
 * G00 GitHub_username GitHub_username GitHub_username
 * G01 grimord VitMexia meg42651
+* G05 AriValente RAACandeias BLASTEDCORE
