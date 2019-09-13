@@ -8,3 +8,4 @@ Please, add a line with the following format and incrementing the group number.
 * G05 AriValente RAACandeias BLASTEDCORE
 * G03 jcarapinha lfmartins98
 * G04 MarcoRocha92 
+* G06 Migvp Patricio08 dfilipemartins
