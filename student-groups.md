@@ -9,3 +9,4 @@ Please, add a line with the following format and incrementing the group number.
 * G03 jcarapinha lfmartins98
 * G04 MarcoRocha92 
 * G06 Migvp Patricio08 dfilipemartins
+* G07 helena-sofiaa
