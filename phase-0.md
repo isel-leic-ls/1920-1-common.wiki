@@ -22,8 +22,7 @@ Perform the following operations once:
 ## Database configuration and connectivity test
 
 1. Create a database in the chosen DB Management system (i.e. SQLServer) on your machine. Add a table to represent *students*.
-1. Make a set of tests to check that your system can read (i.e. `SELECT`), update (i.e. `INSERT` and `UPDATE`) and delete (i.e. `DELETE`) over the previous table, using the JDBC interface.
-  * Assign different tests to each member of the group.
+1. Make a set of tests to check that your system can read (i.e. `SELECT`), update (i.e. `INSERT` and `UPDATE`) and delete (i.e. `DELETE`) over the previous table, using the JDBC interface. Assign different tests to each member of the group.
 1. Publish the changes to the group repo.
 
 ## Create tag
