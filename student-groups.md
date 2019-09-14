@@ -10,3 +10,4 @@ Please, add a line with the following format and incrementing the group number.
 * G04 MarcoRocha92 
 * G06 Migvp Patricio08 dfilipemartins
 * G07 helena-sofiaa
+* G08 miguellopes99 a44802isel @ordepahnuc
