@@ -9,8 +9,8 @@ Please, add a line with the following format and incrementing the group number.
 * G03 jcarapinha lfmartins98
 * G04 MarcoRocha92 
 * G06 Migvp ~~Patricio08~~ dfilipemartins
-* G07 helena-sofiaa
+* ~~G07 helena-sofiaa~~
 * G08 miguellopes99 a44802isel ordepahnuc
 * G09 AntonioEusebio A44866 tomassms
 * ~~G10 BLdMMR~~
-* G11 dzvicente ceciliaduarte
+* G11 dzvicente ceciliaduarte JosuePatatas
