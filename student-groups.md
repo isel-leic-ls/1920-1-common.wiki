@@ -5,7 +5,7 @@ Please, add a line with the following format and incrementing the group number.
 * G01 grimord VitMexia meg42651
 * G02 zepedros AteBreves Tdm9
 * G03 jcarapinha lfmartins98
-* G04 MarcoRocha92
+* G04 MarcoRocha92 pflamaral
 * G05 AriValente RAACandeias BLdMMR 
 * G06 Migvp ~~Patricio08~~ dfilipemartins helena-sofiaa
 * ~~G07 helena-sofiaa~~
