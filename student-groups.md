@@ -5,7 +5,7 @@ Please, add a line with the following format and incrementing the group number.
 * G00 GitHub_username GitHub_username GitHub_username
 * G01 grimord VitMexia meg42651
 * G02 zepedros AteBreves Tdm9
-* G05 AriValente RAACandeias BLASTEDCORE
+* G05 AriValente RAACandeias BLdMMR
 * G03 jcarapinha lfmartins98
 * G04 MarcoRocha92 
 * G06 Migvp Patricio08 dfilipemartins
