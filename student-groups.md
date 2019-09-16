@@ -8,7 +8,7 @@ Please, add a line with the following format and incrementing the group number.
 * G05 AriValente RAACandeias BLdMMR
 * G03 jcarapinha lfmartins98
 * G04 MarcoRocha92 
-* G06 Migvp Patricio08 dfilipemartins
+* G06 Migvp ~~Patricio08~~ dfilipemartins
 * G07 helena-sofiaa
 * G08 miguellopes99 a44802isel ordepahnuc
 * G09 AntonioEusebio A44866 tomassms
