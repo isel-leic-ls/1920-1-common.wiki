@@ -10,7 +10,7 @@ The Software Laboratory project is comprised by the analysis, design and impleme
 It is characterized by:
   * An unique name.
   * A short description.
-  * Other project settings, such as the graph of possible state evolutions or the set of possible labels.
+  * Other project settings, such as the set of possible labels.
 
 * A _task_ is something that needs to be done in the context of a project, such as adding a new functionality, solving an error, adding a test, or creating a final release.
 A _task_ always exists in the context of a project.
