@@ -121,6 +121,10 @@ The following non-functional requirements will be highly valued.
 * Readability.
 * Testability, including on machines not belonging to the development team.
 
+## Additional information ##
+
+See [docs](https://github.com/isel-leic-ls/1920-1-common/tree/master/docs) for additional information about designing and implementing this application.
+
 ## Report
 
 The phase 1 delivery must include a technical report, present in the repository's wiki, with the following minimum content:
