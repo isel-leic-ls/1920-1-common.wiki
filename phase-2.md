@@ -49,7 +49,8 @@ If this header is absent, then the representation is written into the standard o
 * The command `POST /projects` is added with the following parameters:
   * `initial-state` - defines the name for the _initial_ state.
   * `state-transition` - defines a possible state transition and the value should be in the form `{previous-state-name}~{next-state-name}`
-For instance, the following command creates a project with three states (line breakes for readability only):
+  * This command must check that all defined states are reachable via one or more transitions starting ant the initial state.
+For instance, the following command creates a project with three states (line brakes for readability only):
 
 ```
 POST /projects name=LS
