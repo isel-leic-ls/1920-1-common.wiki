@@ -48,7 +48,7 @@ If this header is absent, then the representation is written into the standard o
 
 * The command `POST /projects` is added with the following parameters:
   * `initial-state` - defines the name for the _initial_ state.
-  * `state-transition` - defines a possible state transition and the value should be in the form `{previous-state-name}~{next-state-name}`
+  * `state-transition` - defines a possible state transition and the value should be in the form `{previous-state-name}~{next-state-name}`.
   * This command must check that all defined states are reachable via one or more transitions starting ant the initial state.
 For instance, the following command creates a project with three states (line brakes for readability only):
 
@@ -68,7 +68,9 @@ POST /projects name=LS
   * The `sort` values `open-task-count` and `closed-task-count` are removed.
   * The new `sort` value template must be supported `{state}-task-count`, which sorts the output by the number of tasks in the `state` state.
 
-* New command `GET /projects/{pid}/tasks/{tid}` that changes task `tid`, receiving the same parameters as `POST /projects/{pid}/tasks`.
+* New command `PUT /projects/{pid}/tasks/{tid}` that _fully_ changes task `tid`, receiving the same parameters as `POST /projects/{pid}/tasks`.
+
+* New command `PUT /projects/{pid}/tasks/{tid}/commends/{cid}` that _fully_ changes comment `cid`.
 
 ## Delivery date ##
 
