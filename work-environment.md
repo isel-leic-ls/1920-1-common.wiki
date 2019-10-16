@@ -94,4 +94,4 @@ A pasta "build/" contém todos os ficheiros produzidos de forma automática a pa
 
 ### Pasta "vendor/"
 
-A pasta "vendor/" contém ficheiros adicionais, não produzidos pela equipa de desenvolvimento nem gerados a partir destes. São exemplo os ficheiros ".jar" com bibliotecas de classes externas, presentes na pasta interna "vendor/main" e "vendor/lib" (e.g. junit-4.8.1.jar).
+A pasta "vendor/" contém ficheiros adicionais, não produzidos pela equipa de desenvolvimento nem gerados a partir destes. São exemplo os ficheiros ".jar" com bibliotecas de classes externas, presentes na pasta interna "vendor/main" e "vendor/test" (e.g. junit-4.8.1.jar).
