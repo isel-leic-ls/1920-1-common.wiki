@@ -12,11 +12,11 @@ Each group will have a maximum of 15 minutes for their demonstration.
 1. List projects directly from the console. Ensure the application ends after showing an empty list.
 1. Start the application without any parameters and execute the following commands from inside the application.
 1. Create the `ls` project with two labels `feature` and `defect`, the `todo` initial state and the following state transitions:
-  * `todo~doing`
-  * `doing~done`
-  * `doing~todo`
-  * `todo~refinement`
-  * `refinement~doing`
+    * `todo~doing`
+    * `doing~done`
+    * `doing~todo`
+    * `todo~refinement`
+    * `refinement~doing`
 1. Create the task `phase-3` with the label `feature`. Show task details.
 1. Move this task into the `doing` state. Show task details.
 1. Move this task into the `todo` state. Show task details.
