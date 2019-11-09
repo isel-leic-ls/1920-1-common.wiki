@@ -12,6 +12,8 @@ The main requirement for the third phase is the delivery of an HTTP interface ab
 This interface must use the HTTP (Hypertext Transfer Protocol) protocol to receive command requests and return their responses.
 The response's contents must use the `text/plain`,  and `text/html`.
 
+The HTTP interface server must be available when the application starts, on the port defined by the `PORT` environment variable, or on port `8080` if this environment variable is not defined.
+
 ### Hypermedia
 
 The responses for any successful request must fulfil the following requirements:
