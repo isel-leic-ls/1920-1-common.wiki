@@ -32,7 +32,7 @@ Each group will have a maximum of 15 minutes for their demonstration.
 1. List projects sorted by number of tasks in the `doing` phase.
 1. List projects by number of tasks.
 1. Show that the following project creation fails: `daw` project with two labels `feature` and `defect`, the `todo` initial state and the following state transitions:
-  * `done`~`doing`
-  * `todo`~`doing`
+    * `done`~`doing`
+    * `todo`~`doing`
 1. Show that the following 
 1. Exit the application.
