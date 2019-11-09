@@ -12,4 +12,6 @@
 
 [Phase 2](phase-2)
 
+[Phase 3](phase-3)
+
 [Evaluation calendar](evaluation-calendar)
