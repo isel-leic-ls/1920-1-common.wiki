@@ -14,6 +14,8 @@
 
 [Phase 3](phase-3)
 
+[Phase 4](phase-4)
+
 [Evaluation calendar](evaluation-calendar)
 
 [Demonstration guide](demonstration-guide)
