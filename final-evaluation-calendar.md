@@ -8,7 +8,7 @@
 
 ## January 8 (Wednesday)
 
-* 11:00 - 12:30: Group 06
+* 11:00 - 12:30: G06
 * 14:00 - 15:30: G05
 * 15:30 - 17:00: G11
 * 17:00 - 18:30: available, edit with group number
