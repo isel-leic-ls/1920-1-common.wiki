@@ -10,7 +10,7 @@
 
 * 11:00 - 12:30: Group 06
 * 14:00 - 15:30: available, edit with group number
-* 15:00 - 17:00: available, edit with group number
+* 15:30 - 17:00: G11
 * 17:00 - 18:30: available, edit with group number
 * 18:30 - 20:00: available, edit with group number
 * 20:00 - 21:30: available, edit with group number
