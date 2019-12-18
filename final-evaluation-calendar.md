@@ -2,7 +2,7 @@
 
 ## January 6 (Monday)
 
-* 17:00 - 18:30: available, edit with group number
+* 17:00 - 18:30: G08
 * 18:30 - 20:00: available, edit with group number
 * 20:00 - 21:30: available, edit with group number
 
