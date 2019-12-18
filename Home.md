@@ -19,3 +19,5 @@
 [Evaluation calendar](evaluation-calendar)
 
 [Demonstration guide](demonstration-guide)
+
+[Final evaluation calendar ("discussões")](final-evaluation-calendar)
