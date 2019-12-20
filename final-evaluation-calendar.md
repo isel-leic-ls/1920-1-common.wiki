@@ -4,7 +4,7 @@
 
 * 17:00 - 18:30: G08
 * 18:30 - 20:00: G01
-* 20:00 - 21:30: available, edit with group number
+* 20:00 - 21:30: G04
 
 ## January 8 (Wednesday)
 
