@@ -21,3 +21,5 @@
 [Demonstration guide](demonstration-guide)
 
 [Final evaluation calendar ("discussões")](final-evaluation-calendar)
+
+[Final evaluation demonstration guide](final-evaluation-guide)
