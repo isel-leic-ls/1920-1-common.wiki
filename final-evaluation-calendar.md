@@ -14,3 +14,12 @@
 * 17:00 - 18:30: G09
 * 18:30 - 20:00: G02
 * 20:00 - 21:30: G03
+
+## January 14 (Tuesday)
+
+* 17:00 - 18:30: available, edit with your student number
+
+## January 16 (Thursday)
+
+* 17:00 - 18:30: available, edit with your student number
+* 18:30 - 20:00: available, edit with your student number
